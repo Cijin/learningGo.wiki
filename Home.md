@@ -8,5 +8,7 @@ This is what I want to share, but keep in mind, although this worked for me, it 
 
 If you see anything that can be done better or worse is completely wrong please feel free to create an Issue or a PR. I'm not an expert in the language, and would really appreciate learning more about the gaps in my knowledge. 
 
+I hope you enjoy Go as much as I do or more.
+
 Thank you.
 Cijin
