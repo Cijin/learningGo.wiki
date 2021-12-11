@@ -9,3 +9,5 @@
 *   ### Custom Sort
 
 ## Bcrypt
+
+[Practice Questions 6]()
